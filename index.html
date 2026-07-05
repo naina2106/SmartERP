@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartERP - Keyboard-Driven Billing, Inventory & Accounting</title>
+    <meta name="description"
+        content="A Tally-inspired, fully keyboard-driven billing, inventory, and accounting system built with modern web technologies.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- TOP HEADER BAR -->
+        <header>
+            <div class="header-left">
+                <div class="app-logo">
+                    <span>SmartERP</span>
+                </div>
+                <div class="header-company-info" id="header-company-info">
+                    Company: <strong id="current-company-display">None</strong>
+                </div>
+            </div>
+            <div class="header-right">
+                <span id="current-period-display">Period: 01-Apr-2026 to 31-Mar-2027</span>
+                <span id="current-date-display">Date: 24-Jun-2026</span>
+            </div>
+        </header>
+
+        <!-- MAIN WORKSPACE -->
+        <div class="workspace">
+            <!-- WORKSPACE INTERACTIVE CONTENT -->
+            <main class="main-content" id="main-content">
+                <!-- Dynamically updated by app.js -->
+            </main>
+
+            <!-- RIGHT SIDEBAR SHORTCUTS BAR -->
+            <aside class="sidebar">
+                <div class="sidebar-title">Shortcuts</div>
+                <ul class="shortcut-list" id="shortcut-list">
+                    <!-- Dynamically populated or updated based on screen -->
+                </ul>
+            </aside>
+        </div>
+
+        <!-- FOOTER STATUS & CHEAT SHEET -->
+        <footer>
+            <div class="footer-left">
+                <span>Use <kbd>↑</kbd> <kbd>↓</kbd> or <kbd>Tab</kbd> to navigate. <kbd>Enter</kbd> to Select.
+                    <kbd>Esc</kbd> to go back/cancel.</span>
+            </div>
+            <div class="footer-right">
+                <span>Version 1.0 (MVP) | Keyboard-First Mode</span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Application Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
